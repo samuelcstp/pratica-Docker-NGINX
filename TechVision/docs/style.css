@@ -1,0 +1,48 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f0e8;
+  color: #111;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 5vw;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+.logo { font-weight: 600; font-size: 1.1rem; }
+
+.badge {
+  font-size: .78rem; font-weight: 600;
+  padding: 4px 12px; border-radius: 50px;
+  text-transform: uppercase; letter-spacing: .05em;
+}
+.badge.blog { background: #1a6b2f; color: #fff; }
+.badge.docs { background: #1a3a6b; color: #fff; }
+
+main { padding: 48px 5vw; }
+main h1 { font-size: 1.7rem; font-weight: 600; }
+main p { color: #666; margin-top: .4rem; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem; margin-top: 2rem;
+}
+.card {
+  background: #fff; border-radius: 8px;
+  padding: 1.2rem; border: 1px solid #e5e5e5;
+}
+.card-date { font-size: .78rem; color: #888; margin-bottom: .4rem; }
+.card-title { font-weight: 600; }
+.card-desc { font-size: .85rem; color: #888; margin-top: .3rem; }
+
+footer {
+  padding: 20px 5vw;
+  color: #aaa; font-size: .82rem;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 2rem;
+}

@@ -1,0 +1,20 @@
+services:
+  node:
+    build: .
+    networks:
+      - interna
+    # sem ports: — Node invisível pro host
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - node
+    networks:
+      - interna
+
+networks:
+  interna:

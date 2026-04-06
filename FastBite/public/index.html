@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastBite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">FastBite</div>
+  <span class="tagline">Entrega em 30 minutos</span>
+</nav>
+
+<div class="hero">
+  <h1>Comida saudável entregue na sua porta</h1>
+  <p>Pratos frescos e nutritivos, preparados na hora.</p>
+  <a href="#pedido" class="btn">Fazer pedido</a>
+</div>
+
+<div class="menu">
+  <div class="card">
+    <div class="card-name">Power Bowl</div>
+    <div class="card-desc">Frango grelhado, quinoa, abacate e mix de folhas</div>
+    <div class="card-footer">
+      <span class="card-price">R$ 38,90</span>
+      <button onclick="selecionar('Power Bowl')">Adicionar</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-name">Sopa Detox</div>
+    <div class="card-desc">Legumes, gengibre, curcuma e espinafre</div>
+    <div class="card-footer">
+      <span class="card-price">R$ 29,90</span>
+      <button onclick="selecionar('Sopa Detox')">Adicionar</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-name">Wrap Proteico</div>
+    <div class="card-desc">Atum, grao-de-bico, pepino e tahine</div>
+    <div class="card-footer">
+      <span class="card-price">R$ 32,90</span>
+      <button onclick="selecionar('Wrap Proteico')">Adicionar</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-name">Green Smoothie</div>
+    <div class="card-desc">Espinafre, banana, maca verde e agua de coco</div>
+    <div class="card-footer">
+      <span class="card-price">R$ 18,90</span>
+      <button onclick="selecionar('Green Smoothie')">Adicionar</button>
+    </div>
+  </div>
+</div>
+
+<div class="form-section" id="pedido">
+  <h2>Fazer pedido</h2>
+  <form onsubmit="enviar(event)">
+    <input id="nome" type="text" placeholder="Seu nome" />
+    <input id="endereco" type="text" placeholder="Endereco de entrega" />
+    <select id="prato">
+      <option value="">Escolha seu prato...</option>
+      <option>Power Bowl — R$ 38,90</option>
+      <option>Sopa Detox — R$ 29,90</option>
+      <option>Wrap Proteico — R$ 32,90</option>
+      <option>Green Smoothie — R$ 18,90</option>
+    </select>
+    <button type="submit">Confirmar pedido</button>
+  </form>
+  <div id="feedback"></div>
+</div>
+
+<div class="pedidos-section" id="pedidos">
+  <h2>Pedidos realizados</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Nome</th>
+        <th>Prato</th>
+        <th>Endereco</th>
+        <th>Horario</th>
+      </tr>
+    </thead>
+    <tbody id="pedidos-body">
+      <tr><td colspan="5" class="vazio">Nenhum pedido ainda.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<footer>© 2025 FastBite</footer>
+
+<script src="/main.js"></script>
+</body>
+</html>
